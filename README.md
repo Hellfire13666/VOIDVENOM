@@ -1,57 +1,73 @@
-# VOIDVENOM // CHROMATIC PRISM
+# ☣️ VOIDVENOM // CHROMATIC PRISM
 
 **SWEET SPOT 08 · DEEP SPECTRUM**
 
-A Linux terminal and local HTML research cockpit for public reference material, privacy education and document study.
+![Python](https://img.shields.io/badge/Python-3-purple) ![Linux](https://img.shields.io/badge/Linux-Debian%20%2F%20Ubuntu-green) ![Recipes](https://img.shields.io/badge/Guest%20recipes-20-blueviolet)
 
-## Mandatory installation recipe (Debian / Ubuntu)
+GlitchByte Phantom Labs | A terminal and local HTML research cockpit for public reference material, privacy education and document study.
 
-Run these commands in a terminal on a fresh installation:
+## ⚡ One-paste installation
 
-```bash
-sudo apt update && sudo apt install -y git python3 python3-pil chafa ca-certificates && git clone https://github.com/Hellfire13666/VOIDVENOM.git && cd VOIDVENOM && bash install.sh
-```
-
-The installer refuses to overwrite an existing installation. It installs the two engines together, preserves embedded artwork and leaves browser opening manual. Internet access is needed for public data providers. Provider availability and result counts vary.
-
-If your shell does not already include the local executable directory, add the following to your shell configuration and reload it:
+For a fresh Debian or Ubuntu installation. Review the installer before running it.
 
 ```bash
-export PATH="$HOME/.local/bin:$PATH"
+sudo apt update && sudo apt install -y git python3 python3-pil chafa ca-certificates && git clone https://github.com/Hellfire13666/VOIDVENOM.git && cd VOIDVENOM && bash install.sh && export PATH="$HOME/.local/bin:$PATH"
 ```
 
-## Start
+Mandatory packages: Git, Python 3, Pillow, Chafa and CA certificates. A modern browser is required for local HTML study. The installer refuses to overwrite an existing installation. Add `export PATH="$HOME/.local/bin:$PATH"` to your shell configuration for subsequent sessions if needed.
+
+## Launch
 
 ```bash
 voidvenom
 ```
 
-| Menu | Function |
-| --- | --- |
-| 01 | Privacy Prism: public registration and DNS information, privacy education; existing website-review scope is unchanged. |
-| 02 | Voidreign: eight public reference providers, with paginated terminal results and optional HTML report. |
-| 03 | Violet Shell: local HTML research viewer and document-study controls. |
-| 00 | Exit. |
+| Switch | Module |
+|---|---|
+| 01 | PRIVACY PRISM · registration and privacy education |
+| 02 | VOIDREIGN · public reference research |
+| 03 | VIOLET SHELL · local document study |
+| 00 | Exit |
 
-## Usage recipes
+## 💎 Guest recipe deck
 
-1. **Privacy education:** select 01 and enter a domain you own or administer. Review registration and DNS information. Do not interpret missing data as proof of vulnerability.
-2. **Academic research:** select 02 and enter a topic such as ocean conservation. Use N/P for result pages and Enter to continue. Choose whether to save the report and whether to load the HTML viewer independently.
-3. **Local research cockpit:** select 03. Open the printed HTML path manually in a modern browser. The viewer is stored at `$HOME/.local/share/voidvenom/VIOLET-SHELL.html`.
-4. **Chromatic Decoder:** paste a research passage or use the supported public reference reader. Review terminology, dates and context.
-5. **Prism Dive:** select a term and use context, definition or study controls.
-6. **Deep Spectrum:** select Concepts, Authors, Dates, Sources, Context or Abstracts. Results depend on the document's available information.
+[Open or save the HTML recipe deck](recipes.html) and open it manually in your browser for copy controls. GitHub's source preview may not execute JavaScript.
 
-The eight reference providers are Wikipedia, Open Library, Crossref, OpenAlex, Europe PMC, Internet Archive, Art Institute Chicago and TVmaze.
+Each recipe starts with the same launcher and uses the interactive menu rather than invented command-line flags.
 
-## Privacy and operation
+| # | Recipe | Steps |
+|---|---|---|
+| 01 | Launch cockpit | `voidvenom` → Open the main menu; select a module interactively. |
+| 02 | Exit cockpit | `voidvenom` → Select 00 to exit. |
+| 03 | Privacy education | `voidvenom` → Select 01 and review registration information for a domain you administer. |
+| 04 | Local HTML study | `voidvenom` → Use the local HTML viewer with a saved page you own. |
+| 05 | Research: ocean conservation | `voidvenom` → Select 02 and enter ocean conservation. Review public reference results. |
+| 06 | Research: renewable energy | `voidvenom` → Select 02 and enter renewable energy. Review public reference results. |
+| 07 | Research: ancient pottery | `voidvenom` → Select 02 and enter ancient pottery. Review public reference results. |
+| 08 | Research: public libraries | `voidvenom` → Select 02 and enter public libraries. Review public reference results. |
+| 09 | Research: astronomy | `voidvenom` → Select 02 and enter astronomy. Review public reference results. |
+| 10 | Research: botanical illustration | `voidvenom` → Select 02 and enter botanical illustration. Review public reference results. |
+| 11 | Research: classical music | `voidvenom` → Select 02 and enter classical music. Review public reference results. |
+| 12 | Research: marine biology | `voidvenom` → Select 02 and enter marine biology. Review public reference results. |
+| 13 | Optional report | `voidvenom` → Select 02, research a topic, then choose whether to save a report. |
+| 14 | Violet Shell | `voidvenom` → Select 03 and manually open the displayed HTML path. |
+| 15 | Decode a passage | `voidvenom` → Select 03, open the HTML, paste a passage into Chromatic Decoder. |
+| 16 | Terminology | `voidvenom` → In Chromatic Decoder select a displayed term. |
+| 17 | Context | `voidvenom` → In Prism Dive select Context for a term. |
+| 18 | Definitions | `voidvenom` → In Prism Dive select Define Term. |
+| 19 | Study | `voidvenom` → In Prism Dive select Study Term. |
+| 20 | Deep Spectrum | `voidvenom` → Select a matrix node to inspect available document information. |
 
-Research reports stay local unless you choose to share them. Do not publish personal reports or local configuration. Public provider requests disclose the query to those providers. Use the tools responsibly and respect provider terms. No browser is launched automatically by the installed edition.
+## Reference providers
 
-## Dependencies
+Wikipedia · Open Library · Crossref · OpenAlex · Europe PMC · Internet Archive · Art Institute Chicago · TVmaze.
 
-Python 3, Pillow, Chafa, Git (for cloning), CA certificates and a modern browser for the HTML viewer. Python network requests use the standard library. No third-party Python search library is required.
+## Document study
 
-## Maintainer
+Chromatic Decoder extracts terms, dates and context. Prism Dive offers context, definitions and study actions. Deep Spectrum organizes available concepts, authors, dates, sources, context and abstracts. Missing document fields are not invented.
 
-Hellfire13666
+## Responsible use
+
+Research reports remain local unless shared. Public providers receive queries; availability and result counts vary. Use privacy review only for domains you administer. Open generated HTML manually. Installation on a fresh machine has not yet been independently verified.
+
+**Maintainer:** Hellfire13666
