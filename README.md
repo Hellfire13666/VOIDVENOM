@@ -1,10 +1,18 @@
 # ☣️ VOIDVENOM // CHROMATIC PRISM
 
+[![VOIDVENOM repository social preview](https://opengraph.githubassets.com/785e62f12666c0e83845316b4ad88a8d85b27ed1/Hellfire13666/VOIDVENOM)](https://github.com/Hellfire13666/VOIDVENOM)
+
 **SWEET SPOT 08 · DEEP SPECTRUM**
 
 ![Python](https://img.shields.io/badge/Python-3-purple) ![Linux](https://img.shields.io/badge/Linux-Debian%20%2F%20Ubuntu-green) ![Recipes](https://img.shields.io/badge/Guest%20recipes-20-blueviolet)
 
 GlitchByte Phantom Labs | A terminal and local HTML research cockpit for public reference material, privacy education and document study.
+
+## Mandatory dependencies
+
+```bash
+sudo apt update && sudo apt install -y git python3 python3-pil chafa ca-certificates
+```
 
 ## ⚡ One-paste installation
 
