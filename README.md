@@ -18,6 +18,19 @@ The guest page is hosted on GitHub Pages. Commands run locally in your terminal.
 sudo apt update && sudo apt install -y git python3 python3-pil chafa ca-certificates
 ```
 
+## ⚡ EASY FOUR // ONE-PASTE
+
+After installing the mandatory dependencies above, copy all four lines into your Bash terminal:
+
+```bash
+git clone --branch main --depth 1 https://github.com/Hellfire13666/VOIDVENOM.git "$HOME/glitchbyte-guest-voidvenom" &&
+cd "$HOME/glitchbyte-guest-voidvenom" &&
+bash install.sh &&
+PATH="$HOME/.local/bin:$PATH" voidvenom
+```
+
+This clones the repository, enters the folder, installs the tool and starts it. Use a fresh installation; existing installations are protected.
+
 ## ⚡ One-paste installation
 
 For a fresh Debian or Ubuntu installation. Review the installer before running it.
