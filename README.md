@@ -4,13 +4,13 @@
 
 **SWEET SPOT 08 · DEEP SPECTRUM**
 
-![Python](https://img.shields.io/badge/Python-3-purple) ![Linux](https://img.shields.io/badge/Linux-Debian%20%2F%20Ubuntu-green) ![Recipes](https://img.shields.io/badge/Guest%20recipes-20-blueviolet)
+**Python 3** · **Debian / Ubuntu Linux** · [**20 guest recipes**](https://hellfire13666.github.io/VOIDVENOM/#recipes)
 
 GlitchByte Phantom Labs | A terminal and local HTML research cockpit for public reference material, privacy education and document study.
 
 ### [ENTER THE VOIDVENOM GUEST PAGE](https://hellfire13666.github.io/VOIDVENOM/)
 
-The guest page requires GitHub Pages to be enabled. Commands run locally in your terminal.
+The guest page is hosted on GitHub Pages. Commands run locally in your terminal.
 
 ## Mandatory dependencies
 
@@ -43,7 +43,9 @@ voidvenom
 
 ## 💎 Guest recipe deck
 
-[Open or save the HTML recipe deck](recipes.html) and open it manually in your browser for copy controls. GitHub's source preview may not execute JavaScript.
+[**OPEN THE LIVE 20-RECIPE DECK →**](https://hellfire13666.github.io/VOIDVENOM/#recipes)
+
+Use the live guest page for the installer and working copy controls.
 
 Each recipe starts with the same launcher and uses the interactive menu rather than invented command-line flags.
 
