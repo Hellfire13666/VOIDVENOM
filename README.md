@@ -8,6 +8,10 @@
 
 GlitchByte Phantom Labs | A terminal and local HTML research cockpit for public reference material, privacy education and document study.
 
+### [ENTER THE VOIDVENOM GUEST PAGE](https://hellfire13666.github.io/VOIDVENOM/)
+
+The guest page requires GitHub Pages to be enabled. Commands run locally in your terminal.
+
 ## Mandatory dependencies
 
 ```bash
