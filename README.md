@@ -1,6 +1,6 @@
 # ☣️ VOIDVENOM // CHROMATIC PRISM
 
-[![VOIDVENOM repository social preview](https://opengraph.githubassets.com/785e62f12666c0e83845316b4ad88a8d85b27ed1/Hellfire13666/VOIDVENOM)](https://github.com/Hellfire13666/VOIDVENOM)
+[![VOIDVENOM repository social preview](VOIDVENOM-GitHub-1280x640.jpg)](https://github.com/Hellfire13666/VOIDVENOM)
 
 **SWEET SPOT 08 · DEEP SPECTRUM**
 
